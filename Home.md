@@ -1,3 +1,13 @@
-Welcome to the durdraw wiki!
+# Durdraw Wiki
 
-[Wish List](https://github.com/cmang/durdraw/wiki/Wish-List)
+## Development Information
+
+If you want to hack on Durdraw, are some places to start:
+
+[Development Branch](https://github.com/cmang/durdraw/tree/dev)
+
+[Contributing Guidelines](https://github.com/cmang/durdraw/blob/master/CONTRIBUTING.md)
+
+[Feature Wish List](https://github.com/cmang/durdraw/wiki/Wish-List)
+
+[Issues](https://github.com/cmang/durdraw/issues)
