@@ -2,7 +2,7 @@
 
 ## Development Information
 
-If you want to hack on Durdraw, are some places to start:
+If you want to hack on Durdraw, here are some places to start:
 
 [Development Branch](https://github.com/cmang/durdraw/tree/dev)
 
