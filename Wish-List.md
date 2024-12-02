@@ -23,7 +23,7 @@
 * Way to apply delay to all frames in playback range
 * Open file as new frame
 * Insert empty cell on cursor and shift line/column (this feature would be to delete/shift+delete as Insert line/column is to remove line/column)
-* When pasting from outside of durdraw, justify text on starting column
+* When pasting from outside of durdraw, align left edge of text on starting column (i.e. the same behavior as when pasting from within durdraw)
 
 
 ## Plugin system
