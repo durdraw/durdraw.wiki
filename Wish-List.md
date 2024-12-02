@@ -17,6 +17,14 @@
 * Copy/pasting multiple frames at a time (animation copying)
 * Automatically add file extensions .dur, .ans, .asc etc to save filenames.
 * When saving a file that already has a filename, remove extention and add correct one to default filename. Eg: myfile.ans -> myfile.dur
+* Complex select tool
+* Editor masking (masked cells will be ignored in edits and selections)
+* Inverse playback range when start frame > end frame
+* Way to apply delay to all frames in playback range
+* Open file as new frame
+* Insert empty cell on cursor and shift line/column (this feature would be to delete/shift+delete as Insert line/column is to remove line/column)
+* When pasting from outside of durdraw, justify text on starting column
+
 
 ## Plugin system
 * Support Lua and Python plugins
