@@ -1,6 +1,7 @@
 # Wish List
 
 ## Features
+#### sam's list
 * Background colors in 256 Color Mode
 * Layers
 * Theme selector in the UI (scan ~/.durdraw/themes/ for theme files)
@@ -17,15 +18,16 @@
 * Copy/pasting multiple frames at a time (animation copying)
 * Automatically add file extensions .dur, .ans, .asc etc to save filenames.
 * When saving a file that already has a filename, remove extention and add correct one to default filename. Eg: myfile.ans -> myfile.dur
+* Import file to frame
+#### hk's list
 * Complex select tool
 * Editor masking (masked cells will be ignored in edits and selections)
 * Inverse playback range when start frame > end frame
 * Way to apply delay to all frames in playback range
-* Open file as new frame
 * Insert empty cell on cursor and shift line/column (this feature would be to delete/shift+delete as Insert line/column is to remove line/column)
 * When pasting from outside of durdraw, align left edge of text on starting column (i.e. the same behavior as when pasting from within durdraw)
-
 
 ## Plugin system
 * Support Lua and Python plugins
 * Scan plugins folder automtically
+
