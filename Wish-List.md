@@ -19,6 +19,7 @@
 * Automatically add file extensions .dur, .ans, .asc etc to save filenames.
 * When saving a file that already has a filename, remove extention and add correct one to default filename. Eg: myfile.ans -> myfile.dur
 * Import file to frame
+* Recover the canvas if durdraw crashes
 #### hk's list
 * Complex select tool
 * Editor masking (masked cells will be ignored in edits and selections)
