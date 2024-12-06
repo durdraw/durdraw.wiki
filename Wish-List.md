@@ -20,6 +20,7 @@
 * When saving a file that already has a filename, remove extention and add correct one to default filename. Eg: myfile.ans -> myfile.dur
 * Import file to frame
 * Recover the canvas if durdraw crashes
+* [Endoom](https://doom.fandom.com/wiki/ENDOOM) loading/saving
 #### hk's list
 * Complex select tool
 * Editor masking (masked cells will be ignored in edits and selections)
