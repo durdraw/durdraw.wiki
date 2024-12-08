@@ -22,6 +22,7 @@
 * Import file to frame
 * Recover the canvas if durdraw crashes
 * [Endoom](https://doom.fandom.com/wiki/ENDOOM) loading/saving
+* Pablodraw client/server protocol support
 #### hk's list
 * Complex select tool
 * Editor masking (masked cells will be ignored in edits and selections)
