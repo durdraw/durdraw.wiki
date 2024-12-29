@@ -30,6 +30,7 @@
 * Way to apply delay to all frames in playback range
 * Insert empty cell on cursor and shift line/column (this feature would be to delete/shift+delete as Insert line/column is to remove line/column)
 * When pasting from outside of durdraw, align left edge of text on starting column (i.e. the same behavior as when pasting from within durdraw)
+* Fonts - TheDraw, Figlet, TrueType, etc.
 
 ## Plugin system
 * Support Lua and Python plugins
