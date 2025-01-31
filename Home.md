@@ -11,3 +11,5 @@ If you want to hack on Durdraw, here are some places to start:
 [Feature Wish List](https://github.com/cmang/durdraw/wiki/Wish-List)
 
 [Issues](https://github.com/cmang/durdraw/issues)
+
+When running with --debug mode enabled, you can drop into a debugger (pdb.set_trace()) with esc-X.
