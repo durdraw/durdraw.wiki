@@ -38,3 +38,4 @@
 * Scan plugins folder automtically
 * Pass a Dur movie or frame to a plugin, get back a modified version
 * Select region in Durdraw, pass it to a plugin for modification
+* [Example Python Plugin format](https://github.com/cmang/durdraw/wiki/Example-Python-Plugin)
