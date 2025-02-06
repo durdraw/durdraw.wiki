@@ -8,7 +8,7 @@
 * Theme selector in the UI (scan ~/.durdraw/themes/ for theme files)
 * True color/24-bit [RGB Mode](https://en.wikipedia.org/wiki/ANSI_escape_code#24-bit)
 * Efficient/Differential undo/redo system (for speed improvements on small/slow hardware)
-* Custom Character Sets
+* ~~Custom Character Sets~~ done
 * Custom Palettes
 * MIDI sync/integration
 * 16-bit and 32-bit packed MS-DOS executable export (for playing animations in MS-DOS)
