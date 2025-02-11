@@ -33,9 +33,12 @@
 * Fonts - TheDraw, Figlet, TrueType, etc.
 * Menus that work in too-small-of-a-terminal (I'm thinking manual scrolling for list items, hover-scrolling for item names, and submenus laid over parent menus instead of placed next to them.)
 * optional "character mirroring" for x/y flipping drawing characters.
-       ◢ × ◣
- I.e.  y
-       ◥
+
+`       ◢ × ◣`
+
+` I.e.  y`
+
+`       ◥`
 
 ## Plugin system
 * Support Lua and Python plugins
