@@ -32,6 +32,10 @@
 * When pasting from outside of durdraw, align left edge of text on starting column (i.e. the same behavior as when pasting from within durdraw)
 * Fonts - TheDraw, Figlet, TrueType, etc.
 * Menus that work in too-small-of-a-terminal (I'm thinking manual scrolling for list items, hover-scrolling for item names, and submenus laid over parent menus instead of placed next to them.)
+* optional "character mirroring" for x/y flipping drawing characters.
+       ◢ × ◣
+ I.e.  y
+       ◥
 
 ## Plugin system
 * Support Lua and Python plugins
