@@ -26,11 +26,9 @@
 #### hk's list
 * Complex select tool
 * Inverse playback range when start frame > end frame
-* Way to apply delay to all frames in playback range
 * Insert/replace toggle
 * fg/bg/both/neither color edit toggle
 * Fonts - TheDraw, Figlet, TrueType, etc.
-* "character mirroring" for x/y flipping drawing characters. (i.e. ◢ × ◣, ◢ y ◥)
 
 ## Plugin system
 * Support Lua and Python plugins
