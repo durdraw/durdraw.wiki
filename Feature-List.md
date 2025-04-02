@@ -1,15 +1,14 @@
 Here is a full (possibly incomplete) list of features implemented in Durdraw:
 
 * ANSI, ASCII and Unicode art ert editing (color escape codes)
-* 256 foreground colors, 16 foreground and background colors
+* 256 foreground colors, or 16 foreground and 8 background colors
 * Frame-based, looping animation
 * Frames-per-second speed control (1-50 FPS), with Frame Delays, gives fine control over animation timing
 * Customizable themes
 * CP437 and Utf-8 character support and conversion
 * Runs in modern Unix terminals, like xterm, windows terminal, iterm2, wezterm, etc.
 * Keyboard and mouse driven controls
-* Terminal mouse support for drawing, coloring, erasing, custom brushes, cursor moving, eyedrop, color picking, and int
-* eracting with menus and the UI
+* Terminal mouse support for drawing, coloring, erasing, custom brushes, cursor moving, eyedrop, color picking, and interacting with menus and the UI
 * Extensive mouse scroll wheel support
 * Easy block select (shift-arrow) for copy, cut, paste, flip, fill, coloring, making brushes
 * Full Unicode Block browser
@@ -41,5 +40,5 @@ Here is a full (possibly incomplete) list of features implemented in Durdraw:
 * Window resizes automatically, scales large or small
 * Replace Color
 * Replace Character
-* Different ways to pick a coor
+* Different ways to pick a color (tab and arrow keys, alt-arrows, clicking with mouse, scroll wheel)
 * customize cursor (block, pipe, underscore)
