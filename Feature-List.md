@@ -1,4 +1,4 @@
-Here is a full list of features implemented in Durdraw:
+Here is a full (possibly incomplete) list of features implemented in Durdraw:
 
 * ANSI, ASCII and Unicode art ert editing (color escape codes)
 * 256 foreground colors, 16 foreground and background colors
