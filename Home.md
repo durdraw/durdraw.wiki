@@ -8,6 +8,8 @@ If you want to hack on Durdraw, that's awesome! Here are some places to start:
 
 [Contributing Guidelines](https://github.com/cmang/durdraw/blob/master/CONTRIBUTING.md)
 
+[Feature List](https://github.com/cmang/durdraw/wiki/Feature-List)
+
 [Feature Wish List](https://github.com/cmang/durdraw/wiki/Wish-List)
 
 [Issues](https://github.com/cmang/durdraw/issues)
