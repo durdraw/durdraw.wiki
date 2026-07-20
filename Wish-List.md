@@ -5,7 +5,7 @@
 * Background colors in 256 Color Mode (see [issue #47](https://github.com/cmang/durdraw/issues/47))
 * Layers
 * 16 background colors instead of 8, with iCE Color importing/exporting
-* Theme selector in the UI (scan ~/.durdraw/themes/ for theme files)
+* ~~Theme selector in the UI (scan ~/.durdraw/themes/ for theme files)~~ Done
 * True color/24-bit [RGB Mode](https://en.wikipedia.org/wiki/ANSI_escape_code#24-bit)
 * Efficient/Differential undo/redo system (for speed improvements on small/slow hardware)
 * ~~Custom Character Sets~~ done
@@ -21,7 +21,7 @@
 * When saving a file that already has a filename, remove extention and add correct one to default filename. Eg: myfile.ans -> myfile.dur
 * Import file to frame
 * Recover the canvas if durdraw crashes
-* [Endoom](https://doom.fandom.com/wiki/ENDOOM) loading/saving
+* ~~[Endoom](https://doom.fandom.com/wiki/ENDOOM) loading/saving~~ (done)
 * Pablodraw client/server protocol support
 #### hk's list
 * Complex select tool
