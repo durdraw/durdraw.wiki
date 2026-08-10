@@ -5,10 +5,10 @@
 * Background colors in 256 Color Mode (see [issue #47](https://github.com/cmang/durdraw/issues/47))
 * Layers
 * 16 background colors instead of 8, with iCE Color importing/exporting
-* ~~Theme selector in the UI, auto scan ~/.durdraw/themes/ for theme files~~ Done
+* DONE! Theme selector in the UI, auto scan ~/.durdraw/themes/ for theme files
 * True color/24-bit [RGB Mode](https://en.wikipedia.org/wiki/ANSI_escape_code#24-bit)
 * Efficient/Differential undo/redo system (for speed improvements on small/slow hardware)
-* ~~Custom Character Sets~~ done
+* DONE! Custom Character Sets
 * Custom Palettes
 * MIDI sync/integration
 * 16-bit and 32-bit packed MS-DOS executable export (for playing animations in MS-DOS)
@@ -16,13 +16,13 @@
 * [Teletext](https://en.wikipedia.org/wiki/Teletext) loading/saving
 * Importing classic ansimation
 * Animation brushes (like DeluxePaint)
-* Copy/pasting multiple frames at a time (animation copying)
+* DONE! Copy/pasting multiple frames at a time (animation copying)
 * Automatically add file extensions .dur, .ans, .asc etc to save filenames.
 * When saving a file that already has a filename, remove extention and add correct one to default filename. Eg: myfile.ans -> myfile.dur
 * Import file to frame
 * Recover the canvas if durdraw crashes
-* ~~[Endoom](https://doom.fandom.com/wiki/ENDOOM) loading/saving~~ (done)
-* Pablodraw client/server protocol support
+* DONE! [Endoom](https://doom.fandom.com/wiki/ENDOOM) loading/saving
+* Moebius and Pablodraw client/server protocol support
 #### hk's list
 * Complex select tool
 * Inverse playback range when start frame > end frame
@@ -31,8 +31,8 @@
 * Fonts - TheDraw, Figlet, TrueType, etc.
 
 ## Plugin system
+* Documentation: https://github.com/durdraw/durdraw/blob/dev/plugin-format.md
 * Support Lua and Python plugins
-* Scan plugins folder automtically
-* Pass a Dur movie or frame to a plugin, get back a modified version
+* DONE! Scan plugins folder automtically
+* DONE! Pass a Dur movie or frame to a plugin, get back a modified version
 * Select region in Durdraw, pass it to a plugin for modification
-* [Example Python Plugin format](https://github.com/cmang/durdraw/wiki/Example-Python-Plugin)
