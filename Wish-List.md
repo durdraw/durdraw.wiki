@@ -4,7 +4,9 @@
 #### sam's list
 * Background colors in 256 Color Mode (see [issue #47](https://github.com/cmang/durdraw/issues/47))
 * Layers
-* 16 background colors instead of 8, with iCE Color importing/exporting
+* Bold, underline, blink, inverse
+* Monochrome Vt100 editing mode
+* 16 background colors instead of 8 + 8 bold, with iCE Color importing/exporting
 * DONE! Theme selector in the UI, auto scan ~/.durdraw/themes/ for theme files
 * True color/24-bit [RGB Mode](https://en.wikipedia.org/wiki/ANSI_escape_code#24-bit)
 * Efficient/Differential undo/redo system (for speed improvements on small/slow hardware)
